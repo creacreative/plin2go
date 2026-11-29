@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-11-28T20:43:20.460Z",
+  "actualizat_la": "2026-11-29T01:49:48.729Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.3437,
   "curs_eur_data": "2026-11-27",
