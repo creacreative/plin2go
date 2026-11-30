@@ -1,8 +1,8 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-11-30T10:58:25.633Z",
+  "actualizat_la": "2026-11-30T23:58:04.849Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
-  "curs_eur": 5.3437,
-  "curs_eur_data": "2026-11-27",
+  "curs_eur": 5.3445,
+  "curs_eur_data": "2026-11-30",
   "curs_eur_sursa": "Banca Centrala Europeana, prin frankfurter.app",
   "judete": {
     "alba": {
