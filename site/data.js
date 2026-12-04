@@ -1,8 +1,8 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-04T09:04:44.264Z",
+  "actualizat_la": "2026-12-04T18:40:03.514Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
-  "curs_eur": 5.342,
-  "curs_eur_data": "2026-12-03",
+  "curs_eur": 5.3496,
+  "curs_eur_data": "2026-12-04",
   "curs_eur_sursa": "Banca Centrala Europeana, prin frankfurter.app",
   "judete": {
     "alba": {
@@ -65,8 +65,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.92,
-            "max": 4.92
+            "min": 4.97,
+            "max": 4.97
           },
           "are_gpl": true
         },
@@ -135,6 +135,308 @@ window.PECO_DATA = {
             "max": 4.97
           },
           "are_gpl": true
+        }
+      ]
+    },
+    "arad": {
+      "judet": "Arad",
+      "cel_mai_ieftin": {
+        "benzina": {
+          "pret": 8.91,
+          "brand": "PETROM",
+          "statie": "3 ARAD (MICALACA)",
+          "adresa": "str. Iuliu Maniu nr. 286"
+        },
+        "motorina": {
+          "pret": 10.23,
+          "brand": "SOCAR",
+          "statie": "Arad Saguna",
+          "adresa": "Str. Andrei Saguna nr. 99-101, Arad, jud. Arad"
+        }
+      },
+      "brands": [
+        {
+          "brand": "GAZPROM",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.32,
+            "max": 10.32
+          },
+          "motorina_premium": {
+            "min": 11.35,
+            "max": 11.35
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.27,
+            "max": 10.27
+          },
+          "motorina_premium": {
+            "min": 11.24,
+            "max": 11.24
+          },
+          "gpl": {
+            "min": 4.85,
+            "max": 4.85
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.65
+          },
+          "motorina": {
+            "min": 10.32,
+            "max": 10.34
+          },
+          "motorina_premium": {
+            "min": 11.35,
+            "max": 11.35
+          },
+          "gpl": {
+            "min": 4.93,
+            "max": 4.93
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.32,
+            "max": 10.32
+          },
+          "motorina_premium": {
+            "min": 11.32,
+            "max": 11.32
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "PETROM",
+          "benzina": {
+            "min": 8.91,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.53,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.25,
+            "max": 10.26
+          },
+          "motorina_premium": {
+            "min": 11.21,
+            "max": 11.22
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "ROMPETROL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.84
+          },
+          "motorina": {
+            "min": 10.26,
+            "max": 10.32
+          },
+          "motorina_premium": {
+            "min": 11.32,
+            "max": 11.35
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "SOCAR",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.94
+          },
+          "benzina_premium": {
+            "min": 9.52,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.23,
+            "max": 10.29
+          },
+          "motorina_premium": {
+            "min": 10.63,
+            "max": 10.69
+          },
+          "gpl": null,
+          "are_gpl": false
+        }
+      ]
+    },
+    "arges": {
+      "judet": "Argeș",
+      "cel_mai_ieftin": {
+        "benzina": {
+          "pret": 8.92,
+          "brand": "PETROM",
+          "statie": "1 PITESTI (MARACINENI)",
+          "adresa": "Calea Campulung nr. 1"
+        },
+        "motorina": {
+          "pret": 10.26,
+          "brand": "PETROM",
+          "statie": "1 PITESTI (MARACINENI)",
+          "adresa": "Calea Campulung nr. 1"
+        }
+      },
+      "brands": [
+        {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.27,
+            "max": 10.27
+          },
+          "motorina_premium": {
+            "min": 11.24,
+            "max": 11.24
+          },
+          "gpl": {
+            "min": 4.82,
+            "max": 4.82
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.97,
+            "max": 9.03
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.69
+          },
+          "motorina": {
+            "min": 10.3,
+            "max": 10.38
+          },
+          "motorina_premium": {
+            "min": 11.35,
+            "max": 11.43
+          },
+          "gpl": {
+            "min": 4.93,
+            "max": 4.93
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.32,
+            "max": 10.32
+          },
+          "motorina_premium": {
+            "min": 11.32,
+            "max": 11.32
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "PETROM",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.26,
+            "max": 10.26
+          },
+          "motorina_premium": {
+            "min": 11.22,
+            "max": 11.22
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "ROMPETROL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.32,
+            "max": 10.32
+          },
+          "motorina_premium": {
+            "min": 11.35,
+            "max": 11.35
+          },
+          "gpl": null,
+          "are_gpl": false
         }
       ]
     },
@@ -826,8 +1128,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -977,8 +1279,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -1273,8 +1575,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.84,
-            "max": 4.84
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -1339,8 +1641,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -1427,8 +1729,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -1847,8 +2149,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.9,
-            "max": 4.9
+            "min": 4.95,
+            "max": 4.95
           },
           "are_gpl": true
         },
@@ -2388,8 +2690,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         }
@@ -2585,8 +2887,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.78,
-            "max": 4.78
+            "min": 4.83,
+            "max": 4.83
           },
           "are_gpl": true
         },
@@ -2857,8 +3159,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.87,
-            "max": 4.87
+            "min": 4.97,
+            "max": 4.97
           },
           "are_gpl": true
         },
@@ -3268,8 +3570,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.73,
-            "max": 4.73
+            "min": 4.78,
+            "max": 4.78
           },
           "are_gpl": true
         }
@@ -4042,8 +4344,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -4332,8 +4634,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.87,
-            "max": 4.87
+            "min": 4.97,
+            "max": 4.97
           },
           "are_gpl": true
         },
@@ -4927,8 +5229,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
