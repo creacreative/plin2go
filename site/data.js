@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-04T18:40:03.514Z",
+  "actualizat_la": "2026-12-05T01:30:16.385Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.3496,
   "curs_eur_data": "2026-12-04",
@@ -1427,8 +1427,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.83,
-            "max": 4.89
+            "min": 4.88,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -2016,8 +2016,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.91,
-            "max": 4.91
+            "min": 4.96,
+            "max": 4.96
           },
           "are_gpl": true
         },
@@ -2258,8 +2258,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.89,
-            "max": 4.89
+            "min": 4.94,
+            "max": 4.94
           },
           "are_gpl": true
         },
@@ -3912,8 +3912,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.92,
-            "max": 4.92
+            "min": 4.97,
+            "max": 4.97
           },
           "are_gpl": true
         },
@@ -4782,8 +4782,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.88,
-            "max": 4.88
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -4930,8 +4930,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.88,
-            "max": 4.88
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -5571,8 +5571,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.9,
-            "max": 4.9
+            "min": 4.95,
+            "max": 4.95
           },
           "are_gpl": true
         },
