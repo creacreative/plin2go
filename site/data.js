@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-05T01:30:16.385Z",
+  "actualizat_la": "2026-12-05T10:07:15.873Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.3496,
   "curs_eur_data": "2026-12-04",
@@ -219,8 +219,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -1862,8 +1862,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -3637,8 +3637,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
@@ -4045,8 +4045,8 @@ window.PECO_DATA = {
             "max": 11.35
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
