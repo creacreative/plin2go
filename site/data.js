@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-05T19:02:37.552Z",
+  "actualizat_la": "2026-12-06T01:26:39.566Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.3496,
   "curs_eur_data": "2026-12-04",
@@ -370,8 +370,8 @@ window.PECO_DATA = {
             "max": 11.43
           },
           "gpl": {
-            "min": 4.93,
-            "max": 4.93
+            "min": 4.98,
+            "max": 4.98
           },
           "are_gpl": true
         },
