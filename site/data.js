@@ -1,8 +1,8 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-08T09:40:22.143Z",
+  "actualizat_la": "2026-12-08T21:43:00.485Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
-  "curs_eur": 5.3491,
-  "curs_eur_data": "2026-12-07",
+  "curs_eur": 5.3502,
+  "curs_eur_data": "2026-12-08",
   "curs_eur_sursa": "Banca Centrala Europeana, prin frankfurter.app",
   "judete": {
     "alba": {
@@ -148,7 +148,7 @@ window.PECO_DATA = {
           "adresa": "str. Iuliu Maniu nr. 286"
         },
         "motorina": {
-          "pret": 10.13,
+          "pret": 10.04,
           "brand": "PETROM",
           "statie": "3 ARAD (MICALACA)",
           "adresa": "str. Iuliu Maniu nr. 286"
@@ -166,12 +166,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.2,
+            "max": 10.2
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.23,
+            "max": 11.23
           },
           "gpl": null,
           "are_gpl": false
@@ -187,12 +187,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.85,
@@ -211,12 +211,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.22
+            "min": 10.11,
+            "max": 10.13
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.98,
@@ -235,12 +235,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -256,12 +256,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.13,
-            "max": 10.14
+            "min": 10.04,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.12,
-            "max": 11.13
+            "min": 11.06,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -277,12 +277,12 @@ window.PECO_DATA = {
             "max": 9.84
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.2
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.26
+            "min": 11.17,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -298,12 +298,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.23,
-            "max": 10.29
+            "min": 10.11,
+            "max": 10.19
           },
           "motorina_premium": {
-            "min": 10.63,
-            "max": 10.69
+            "min": 10.51,
+            "max": 10.59
           },
           "gpl": null,
           "are_gpl": false
@@ -320,7 +320,7 @@ window.PECO_DATA = {
           "adresa": "Calea Campulung nr. 1"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 PITESTI (MARACINENI)",
           "adresa": "Calea Campulung nr. 1"
@@ -338,12 +338,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.82,
@@ -362,12 +362,12 @@ window.PECO_DATA = {
             "max": 9.69
           },
           "motorina": {
-            "min": 10.3,
-            "max": 10.38
+            "min": 10.09,
+            "max": 10.17
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.43
+            "min": 11.17,
+            "max": 11.25
           },
           "gpl": {
             "min": 4.98,
@@ -386,12 +386,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -407,12 +407,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -428,12 +428,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -450,7 +450,7 @@ window.PECO_DATA = {
           "adresa": "Calea Moldovei nr. 98"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 BACAU",
           "adresa": "Calea Moldovei nr. 98"
@@ -468,12 +468,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.14,
+            "max": 11.14
           },
           "gpl": {
             "min": 4.84,
@@ -513,12 +513,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -534,12 +534,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -579,12 +579,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.29
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.66,
-            "max": 10.69
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": null,
           "are_gpl": false
@@ -601,238 +601,15 @@ window.PECO_DATA = {
           "adresa": "SOS.BORSULUI"
         },
         "motorina": {
-          "pret": 10.23,
-          "brand": "SOCAR",
-          "statie": "Oradea Decebal",
-          "adresa": "Oradea, bd. Decebal, nr. 42, colt cu str. Piata Cazarmii"
+          "pret": 10.05,
+          "brand": "PETROM",
+          "statie": "1 ORADEA",
+          "adresa": "SOS.BORSULUI"
         }
       },
       "brands": [
         {
           "brand": "GAZPROM",
-          "benzina": {
-            "min": 8.99,
-            "max": 8.99
-          },
-          "benzina_premium": {
-            "min": 9.64,
-            "max": 9.64
-          },
-          "motorina": {
-            "min": 10.32,
-            "max": 10.32
-          },
-          "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
-          },
-          "gpl": null,
-          "are_gpl": false
-        },
-        {
-          "brand": "LUKOIL",
-          "benzina": {
-            "min": 8.92,
-            "max": 8.92
-          },
-          "benzina_premium": {
-            "min": 9.59,
-            "max": 9.59
-          },
-          "motorina": {
-            "min": 10.27,
-            "max": 10.27
-          },
-          "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
-          },
-          "gpl": {
-            "min": 4.85,
-            "max": 4.85
-          },
-          "are_gpl": true
-        },
-        {
-          "brand": "MOL",
-          "benzina": {
-            "min": 8.99,
-            "max": 8.99
-          },
-          "benzina_premium": {
-            "min": 9.65,
-            "max": 9.65
-          },
-          "motorina": {
-            "min": 10.32,
-            "max": 10.34
-          },
-          "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
-          },
-          "gpl": {
-            "min": 4.98,
-            "max": 4.99
-          },
-          "are_gpl": true
-        },
-        {
-          "brand": "OMV",
-          "benzina": {
-            "min": 8.99,
-            "max": 8.99
-          },
-          "benzina_premium": {
-            "min": 9.64,
-            "max": 9.64
-          },
-          "motorina": {
-            "min": 10.32,
-            "max": 10.32
-          },
-          "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
-          },
-          "gpl": null,
-          "are_gpl": false
-        },
-        {
-          "brand": "PETROM",
-          "benzina": {
-            "min": 8.92,
-            "max": 8.92
-          },
-          "benzina_premium": {
-            "min": 9.54,
-            "max": 9.54
-          },
-          "motorina": {
-            "min": 10.26,
-            "max": 10.26
-          },
-          "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
-          },
-          "gpl": null,
-          "are_gpl": false
-        },
-        {
-          "brand": "ROMPETROL",
-          "benzina": {
-            "min": 8.99,
-            "max": 8.99
-          },
-          "benzina_premium": {
-            "min": 9.64,
-            "max": 9.64
-          },
-          "motorina": {
-            "min": 10.32,
-            "max": 10.32
-          },
-          "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
-          },
-          "gpl": {
-            "min": 4.98,
-            "max": 4.98
-          },
-          "are_gpl": true
-        },
-        {
-          "brand": "SOCAR",
-          "benzina": {
-            "min": 8.92,
-            "max": 8.94
-          },
-          "benzina_premium": {
-            "min": 9.54,
-            "max": 9.54
-          },
-          "motorina": {
-            "min": 10.23,
-            "max": 10.29
-          },
-          "motorina_premium": {
-            "min": 10.63,
-            "max": 10.69
-          },
-          "gpl": {
-            "min": 4.84,
-            "max": 4.84
-          },
-          "are_gpl": true
-        }
-      ]
-    },
-    "bistrita": {
-      "judet": "Bistrița-Năsăud",
-      "cel_mai_ieftin": {
-        "benzina": {
-          "pret": 8.92,
-          "brand": "PETROM",
-          "statie": "2 BISTRITA",
-          "adresa": "DN 17, nr. 301"
-        },
-        "motorina": {
-          "pret": 10.14,
-          "brand": "PETROM",
-          "statie": "2 BISTRITA",
-          "adresa": "DN 17, nr. 301"
-        }
-      },
-      "brands": [
-        {
-          "brand": "LUKOIL",
-          "benzina": {
-            "min": 8.92,
-            "max": 8.92
-          },
-          "benzina_premium": {
-            "min": 9.59,
-            "max": 9.59
-          },
-          "motorina": {
-            "min": 10.27,
-            "max": 10.27
-          },
-          "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
-          },
-          "gpl": null,
-          "are_gpl": false
-        },
-        {
-          "brand": "MOL",
-          "benzina": {
-            "min": 8.99,
-            "max": 8.99
-          },
-          "benzina_premium": {
-            "min": 9.65,
-            "max": 9.65
-          },
-          "motorina": {
-            "min": 10.32,
-            "max": 10.32
-          },
-          "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
-          },
-          "gpl": {
-            "min": 4.99,
-            "max": 4.99
-          },
-          "are_gpl": true
-        },
-        {
-          "brand": "OMV",
           "benzina": {
             "min": 8.99,
             "max": 8.99
@@ -853,6 +630,75 @@ window.PECO_DATA = {
           "are_gpl": false
         },
         {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.06,
+            "max": 10.06
+          },
+          "motorina_premium": {
+            "min": 11.08,
+            "max": 11.08
+          },
+          "gpl": {
+            "min": 4.85,
+            "max": 4.85
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.65
+          },
+          "motorina": {
+            "min": 10.11,
+            "max": 10.13
+          },
+          "motorina_premium": {
+            "min": 11.17,
+            "max": 11.17
+          },
+          "gpl": {
+            "min": 4.98,
+            "max": 4.99
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.11,
+            "max": 10.11
+          },
+          "motorina_premium": {
+            "min": 11.17,
+            "max": 11.17
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
           "brand": "PETROM",
           "benzina": {
             "min": 8.92,
@@ -863,12 +709,166 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "ROMPETROL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.05,
+            "max": 10.11
+          },
+          "motorina_premium": {
+            "min": 11.2,
+            "max": 11.2
+          },
+          "gpl": {
+            "min": 4.98,
+            "max": 4.98
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "SOCAR",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.94
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.11,
+            "max": 10.19
+          },
+          "motorina_premium": {
+            "min": 10.51,
+            "max": 10.59
+          },
+          "gpl": {
+            "min": 4.84,
+            "max": 4.84
+          },
+          "are_gpl": true
+        }
+      ]
+    },
+    "bistrita": {
+      "judet": "Bistrița-Năsăud",
+      "cel_mai_ieftin": {
+        "benzina": {
+          "pret": 8.92,
+          "brand": "PETROM",
+          "statie": "2 BISTRITA",
+          "adresa": "DN 17, nr. 301"
+        },
+        "motorina": {
+          "pret": 10.05,
+          "brand": "PETROM",
+          "statie": "2 BISTRITA",
+          "adresa": "DN 17, nr. 301"
+        }
+      },
+      "brands": [
+        {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.06,
+            "max": 10.06
+          },
+          "motorina_premium": {
+            "min": 11.08,
+            "max": 11.08
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.65
+          },
+          "motorina": {
+            "min": 10.11,
+            "max": 10.11
+          },
+          "motorina_premium": {
+            "min": 11.17,
+            "max": 11.17
+          },
+          "gpl": {
+            "min": 4.99,
+            "max": 4.99
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.11,
+            "max": 10.11
+          },
+          "motorina_premium": {
+            "min": 11.17,
+            "max": 11.17
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "PETROM",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.05,
+            "max": 10.05
+          },
+          "motorina_premium": {
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -884,12 +884,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -905,12 +905,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.66,
-            "max": 10.66
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": null,
           "are_gpl": false
@@ -945,12 +945,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.14,
+            "max": 11.14
           },
           "gpl": {
             "min": 4.85,
@@ -1053,12 +1053,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.29,
-            "max": 10.29
+            "min": 10.19,
+            "max": 10.19
           },
           "motorina_premium": {
-            "min": 10.69,
-            "max": 10.69
+            "min": 10.59,
+            "max": 10.59
           },
           "gpl": {
             "min": 4.84,
@@ -1229,10 +1229,10 @@ window.PECO_DATA = {
           "adresa": "Calea Călărașilor"
         },
         "motorina": {
-          "pret": 10.26,
-          "brand": "SOCAR",
-          "statie": "Braila Dig",
-          "adresa": "DN 22B, KM 4 + 200, Braila"
+          "pret": 10.05,
+          "brand": "PETROM",
+          "statie": "GRADINA PUBLICA",
+          "adresa": "Str. Gradinii Publice nr.  cad. 5925, nr. FN"
         }
       },
       "brands": [
@@ -1247,12 +1247,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.14,
+            "max": 11.14
           },
           "gpl": {
             "min": 4.82,
@@ -1271,12 +1271,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.94,
@@ -1295,12 +1295,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -1313,12 +1313,12 @@ window.PECO_DATA = {
           },
           "benzina_premium": null,
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -1334,12 +1334,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -1355,12 +1355,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.66,
-            "max": 10.66
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": null,
           "are_gpl": false
@@ -1679,7 +1679,7 @@ window.PECO_DATA = {
           "adresa": "Calea Caransebesului nr. 6"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "8 RESITA",
           "adresa": "Calea Caransebesului nr. 6"
@@ -1745,12 +1745,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -1766,12 +1766,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -1788,7 +1788,7 @@ window.PECO_DATA = {
           "adresa": "Sos. Cluj Napoca - Turda,nr.257"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "3 CLUJ",
           "adresa": "Sos. Cluj Napoca - Turda,nr.257"
@@ -1806,12 +1806,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.2,
+            "max": 10.2
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.23,
+            "max": 11.23
           },
           "gpl": {
             "min": 4.85,
@@ -1830,12 +1830,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.85,
@@ -1854,12 +1854,12 @@ window.PECO_DATA = {
             "max": 15.49
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.98,
@@ -1878,12 +1878,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -1899,12 +1899,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -1920,12 +1920,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -1941,12 +1941,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.29,
-            "max": 10.29
+            "min": 10.19,
+            "max": 10.19
           },
           "motorina_premium": {
-            "min": 10.69,
-            "max": 10.69
+            "min": 10.59,
+            "max": 10.59
           },
           "gpl": {
             "min": 4.84,
@@ -1966,7 +1966,7 @@ window.PECO_DATA = {
           "adresa": "B-dul Tomis nr. 315"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "26 CONSTANTA",
           "adresa": "B-dul Tomis nr. 315"
@@ -1984,12 +1984,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.83,
@@ -2008,12 +2008,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.96,
@@ -2032,12 +2032,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -2053,12 +2053,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -2074,12 +2074,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 10.32,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": {
             "min": 4.96,
@@ -2099,7 +2099,7 @@ window.PECO_DATA = {
           "adresa": "str. Lt. Paius David nr. 2"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 SF.GHEORGHE",
           "adresa": "str. Lt. Paius David nr. 2"
@@ -2117,12 +2117,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.82,
@@ -2141,12 +2141,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.95,
@@ -2165,12 +2165,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -2186,12 +2186,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -2577,7 +2577,7 @@ window.PECO_DATA = {
           "adresa": "Str. Saturn, nr. 2"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "23 SATURN",
           "adresa": "Str. Saturn, nr. 2"
@@ -2595,12 +2595,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.81,
@@ -2619,12 +2619,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -2640,12 +2640,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -2661,12 +2661,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -2682,12 +2682,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.2
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.26
           },
           "gpl": {
             "min": 4.94,
@@ -2982,7 +2982,7 @@ window.PECO_DATA = {
           "adresa": "Str. Zol Peter, nr . 3"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "2 MIERCUREA CIUC",
           "adresa": "Str. Zol Peter, nr . 3"
@@ -3000,12 +3000,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.82,
@@ -3024,12 +3024,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3045,12 +3045,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3066,12 +3066,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -3087,12 +3087,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3109,7 +3109,7 @@ window.PECO_DATA = {
           "adresa": "Str. Horea, nr. 71"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "2 DEVA",
           "adresa": "Str. Horea, nr. 71"
@@ -3127,12 +3127,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.84,
@@ -3151,12 +3151,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.97,
@@ -3175,12 +3175,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3196,12 +3196,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -3217,12 +3217,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3523,10 +3523,10 @@ window.PECO_DATA = {
           "adresa": "Sos. Bucuresti-Targoviste nr. 296"
         },
         "motorina": {
-          "pret": 10.26,
-          "brand": "PETROM",
-          "statie": "BUFTEA STUDIO",
-          "adresa": "Sos. Bucuresti-Targoviste nr. 296"
+          "pret": 10.05,
+          "brand": "ROMPETROL",
+          "statie": "Buftea",
+          "adresa": "sos. Bucuresti- Pitesti,km 16"
         }
       },
       "brands": [
@@ -3541,12 +3541,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -3562,12 +3562,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": {
             "min": 4.78,
@@ -3587,7 +3587,7 @@ window.PECO_DATA = {
           "adresa": "str. Minerilor nr. 5"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "2 BAIA MARE",
           "adresa": "str. Minerilor nr. 5"
@@ -3605,12 +3605,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.85,
@@ -3629,12 +3629,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.34
+            "min": 10.11,
+            "max": 10.13
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.98,
@@ -3653,12 +3653,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -3674,12 +3674,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -3695,12 +3695,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -3713,12 +3713,12 @@ window.PECO_DATA = {
           },
           "benzina_premium": null,
           "motorina": {
-            "min": 10.29,
-            "max": 10.29
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.69,
-            "max": 10.69
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": null,
           "are_gpl": false
@@ -3995,7 +3995,7 @@ window.PECO_DATA = {
           "adresa": "str. Petru Rares nr. 65"
         },
         "motorina": {
-          "pret": 10.13,
+          "pret": 10.04,
           "brand": "PETROM",
           "statie": "11 DARMANESTI",
           "adresa": "str. Petru Rares nr. 65"
@@ -4013,12 +4013,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.85,
@@ -4037,12 +4037,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.98,
@@ -4061,12 +4061,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4082,12 +4082,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.13,
-            "max": 10.14
+            "min": 10.04,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.12,
-            "max": 11.13
+            "min": 11.06,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -4103,12 +4103,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4124,12 +4124,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.29,
-            "max": 10.29
+            "min": 10.14,
+            "max": 10.19
           },
           "motorina_premium": {
-            "min": 10.69,
-            "max": 10.69
+            "min": 10.54,
+            "max": 10.59
           },
           "gpl": null,
           "are_gpl": false
@@ -4146,7 +4146,7 @@ window.PECO_DATA = {
           "adresa": "str. Textilistului nr. 2"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "2 SLATINA",
           "adresa": "str. Textilistului nr. 2"
@@ -4164,12 +4164,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.83,
@@ -4188,12 +4188,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4209,12 +4209,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4230,12 +4230,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -4251,12 +4251,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.26,
-            "max": 11.26
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -4272,12 +4272,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.66,
-            "max": 10.66
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": null,
           "are_gpl": false
@@ -4294,7 +4294,7 @@ window.PECO_DATA = {
           "adresa": "Calea Bucuresti nr. 230"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 HIPODROM",
           "adresa": "Calea Bucuresti nr. 230"
@@ -4312,12 +4312,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.14,
+            "max": 11.14
           },
           "gpl": {
             "min": 4.81,
@@ -4360,12 +4360,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4381,12 +4381,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -4427,7 +4427,7 @@ window.PECO_DATA = {
           "adresa": "str, Botizului"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 SATU MARE",
           "adresa": "str, Botizului"
@@ -4445,12 +4445,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.85,
@@ -4469,12 +4469,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.34
+            "min": 10.11,
+            "max": 10.13
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.94,
@@ -4493,12 +4493,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -4514,12 +4514,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -4535,12 +4535,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": {
             "min": 4.94,
@@ -5028,7 +5028,7 @@ window.PECO_DATA = {
           "adresa": "DN 6"
         },
         "motorina": {
-          "pret": 10.26,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "14 ALEXANDRIA",
           "adresa": "DN 6"
@@ -5046,12 +5046,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": null,
           "are_gpl": false
@@ -5067,12 +5067,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.99,
@@ -5091,12 +5091,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.32,
-            "max": 11.32
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -5112,12 +5112,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.26,
-            "max": 10.26
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.22,
-            "max": 11.22
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -5133,12 +5133,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.32,
-            "max": 10.32
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.35,
-            "max": 11.35
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": {
             "min": 5.11,
@@ -5330,7 +5330,7 @@ window.PECO_DATA = {
           "adresa": "str. Babadag nr. 148"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 TULCEA",
           "adresa": "str. Babadag nr. 148"
@@ -5348,12 +5348,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.14,
+            "max": 11.14
           },
           "gpl": {
             "min": 4.83,
@@ -5396,12 +5396,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -5521,7 +5521,7 @@ window.PECO_DATA = {
           "adresa": "str. Cuza Voda nr. 58A"
         },
         "motorina": {
-          "pret": 10.14,
+          "pret": 10.05,
           "brand": "PETROM",
           "statie": "1 FOCSANI",
           "adresa": "str. Cuza Voda nr. 58A"
@@ -5539,12 +5539,12 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.27,
-            "max": 10.27
+            "min": 10.06,
+            "max": 10.06
           },
           "motorina_premium": {
-            "min": 11.24,
-            "max": 11.24
+            "min": 11.08,
+            "max": 11.08
           },
           "gpl": {
             "min": 4.82,
@@ -5563,12 +5563,12 @@ window.PECO_DATA = {
             "max": 9.65
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": {
             "min": 4.95,
@@ -5587,12 +5587,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.23,
-            "max": 11.23
+            "min": 11.17,
+            "max": 11.17
           },
           "gpl": null,
           "are_gpl": false
@@ -5608,12 +5608,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.14,
-            "max": 10.14
+            "min": 10.05,
+            "max": 10.05
           },
           "motorina_premium": {
-            "min": 11.13,
-            "max": 11.13
+            "min": 11.07,
+            "max": 11.07
           },
           "gpl": null,
           "are_gpl": false
@@ -5629,12 +5629,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.2,
-            "max": 10.2
+            "min": 10.11,
+            "max": 10.11
           },
           "motorina_premium": {
-            "min": 11.26,
-            "max": 11.26
+            "min": 11.2,
+            "max": 11.2
           },
           "gpl": null,
           "are_gpl": false
@@ -5650,12 +5650,12 @@ window.PECO_DATA = {
             "max": 9.54
           },
           "motorina": {
-            "min": 10.29,
-            "max": 10.29
+            "min": 10.14,
+            "max": 10.14
           },
           "motorina_premium": {
-            "min": 10.69,
-            "max": 10.69
+            "min": 10.54,
+            "max": 10.54
           },
           "gpl": {
             "min": 4.79,
