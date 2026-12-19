@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-19T13:48:47.212Z",
+  "actualizat_la": "2026-12-19T18:03:16.910Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.3497,
   "curs_eur_data": "2026-12-18",
@@ -3390,8 +3390,8 @@ window.PECO_DATA = {
             "max": 9.59
           },
           "motorina": {
-            "min": 10.17,
-            "max": 10.17
+            "min": 10.15,
+            "max": 10.15
           },
           "motorina_premium": {
             "min": 10.99,
