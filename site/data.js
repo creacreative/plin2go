@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-22T20:10:29.211Z",
+  "actualizat_la": "2026-12-23T00:59:06.195Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.349,
   "curs_eur_data": "2026-12-22",
@@ -2581,6 +2581,136 @@ window.PECO_DATA = {
           "brand": "PETROM",
           "statie": "23 SATURN",
           "adresa": "Str. Saturn, nr. 2"
+        }
+      },
+      "brands": [
+        {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.15,
+            "max": 10.15
+          },
+          "motorina_premium": {
+            "min": 10.99,
+            "max": 10.99
+          },
+          "gpl": {
+            "min": 4.86,
+            "max": 4.86
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.65
+          },
+          "motorina": {
+            "min": 10.2,
+            "max": 10.2
+          },
+          "motorina_premium": {
+            "min": 11.29,
+            "max": 11.29
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.2,
+            "max": 10.2
+          },
+          "motorina_premium": {
+            "min": 11.29,
+            "max": 11.29
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "PETROM",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.14,
+            "max": 10.14
+          },
+          "motorina_premium": {
+            "min": 11.19,
+            "max": 11.19
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "ROMPETROL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.2,
+            "max": 10.2
+          },
+          "motorina_premium": {
+            "min": 11.32,
+            "max": 11.32
+          },
+          "gpl": {
+            "min": 4.94,
+            "max": 4.94
+          },
+          "are_gpl": true
+        }
+      ]
+    },
+    "giurgiu": {
+      "judet": "Giurgiu",
+      "cel_mai_ieftin": {
+        "benzina": {
+          "pret": 8.92,
+          "brand": "PETROM",
+          "statie": "3 GIURGIU",
+          "adresa": "Str. Bucuresti, nr. 86A"
+        },
+        "motorina": {
+          "pret": 10.14,
+          "brand": "PETROM",
+          "statie": "3 GIURGIU",
+          "adresa": "Str. Bucuresti, nr. 86A"
         }
       },
       "brands": [
