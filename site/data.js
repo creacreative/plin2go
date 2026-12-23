@@ -1,8 +1,8 @@
 window.PECO_DATA = {
-  "actualizat_la": "2026-12-23T14:44:10.803Z",
+  "actualizat_la": "2026-12-23T20:26:09.762Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
-  "curs_eur": 5.349,
-  "curs_eur_data": "2026-12-22",
+  "curs_eur": 5.3489,
+  "curs_eur_data": "2026-12-23",
   "curs_eur_sursa": "Banca Centrala Europeana, prin frankfurter.app",
   "judete": {
     "alba": {
@@ -4864,6 +4864,154 @@ window.PECO_DATA = {
           "motorina_premium": {
             "min": 10.51,
             "max": 10.51
+          },
+          "gpl": null,
+          "are_gpl": false
+        }
+      ]
+    },
+    "salaj": {
+      "judet": "Sălaj",
+      "cel_mai_ieftin": {
+        "benzina": {
+          "pret": 8.92,
+          "brand": "PETROM",
+          "statie": "2 ZALAU",
+          "adresa": "str. Porolissum nr. 13A"
+        },
+        "motorina": {
+          "pret": 10.11,
+          "brand": "SOCAR",
+          "statie": "Zalau Barnutiu",
+          "adresa": "Str. Simion Barnutiu Nr. 22 A"
+        }
+      },
+      "brands": [
+        {
+          "brand": "LUKOIL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.59,
+            "max": 9.59
+          },
+          "motorina": {
+            "min": 10.15,
+            "max": 10.15
+          },
+          "motorina_premium": {
+            "min": 10.99,
+            "max": 10.99
+          },
+          "gpl": {
+            "min": 4.9,
+            "max": 4.9
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "MOL",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.65,
+            "max": 9.65
+          },
+          "motorina": {
+            "min": 10.2,
+            "max": 10.21
+          },
+          "motorina_premium": {
+            "min": 11.29,
+            "max": 11.29
+          },
+          "gpl": {
+            "min": 4.98,
+            "max": 4.98
+          },
+          "are_gpl": true
+        },
+        {
+          "brand": "OMV",
+          "benzina": {
+            "min": 8.99,
+            "max": 8.99
+          },
+          "benzina_premium": {
+            "min": 9.64,
+            "max": 9.64
+          },
+          "motorina": {
+            "min": 10.2,
+            "max": 10.2
+          },
+          "motorina_premium": {
+            "min": 11.29,
+            "max": 11.29
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "PETROM",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.14,
+            "max": 10.14
+          },
+          "motorina_premium": {
+            "min": 11.19,
+            "max": 11.19
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "ROMPETROL",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.92
+          },
+          "benzina_premium": {
+            "min": 9.54,
+            "max": 9.54
+          },
+          "motorina": {
+            "min": 10.14,
+            "max": 10.14
+          },
+          "motorina_premium": {
+            "min": 11.29,
+            "max": 11.29
+          },
+          "gpl": null,
+          "are_gpl": false
+        },
+        {
+          "brand": "SOCAR",
+          "benzina": {
+            "min": 8.92,
+            "max": 8.94
+          },
+          "benzina_premium": null,
+          "motorina": {
+            "min": 10.11,
+            "max": 10.19
+          },
+          "motorina_premium": {
+            "min": 10.51,
+            "max": 10.59
           },
           "gpl": null,
           "are_gpl": false
