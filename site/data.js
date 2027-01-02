@@ -1,5 +1,5 @@
 window.PECO_DATA = {
-  "actualizat_la": "2027-01-02T07:27:51.952Z",
+  "actualizat_la": "2027-01-02T15:01:34.300Z",
   "sursa": "pretbenzina.ro (date pe retea/brand, agregate pe judet)",
   "curs_eur": 5.349,
   "curs_eur_data": "2026-12-31",
@@ -601,10 +601,10 @@ window.PECO_DATA = {
           "adresa": "str. Seleușului"
         },
         "motorina": {
-          "pret": 10.11,
-          "brand": "GAZPROM",
-          "statie": "Oradea 1 - Borsului",
-          "adresa": "Strada Borsului 53C"
+          "pret": 10.19,
+          "brand": "SOCAR",
+          "statie": "Oradea Decebal",
+          "adresa": "Oradea, bd. Decebal, nr. 42, colt cu str. Piata Cazarmii"
         }
       },
       "brands": [
@@ -619,12 +619,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.11,
-            "max": 10.11
+            "min": 10.28,
+            "max": 10.28
           },
           "motorina_premium": {
-            "min": 11.2,
-            "max": 11.2
+            "min": 11.37,
+            "max": 11.37
           },
           "gpl": null,
           "are_gpl": false
@@ -5158,10 +5158,10 @@ window.PECO_DATA = {
           "adresa": "Calea Stan Vidrighin"
         },
         "motorina": {
-          "pret": 10.11,
-          "brand": "GAZPROM",
-          "statie": "Timisoara 1  - Calea Aradului",
-          "adresa": "Calea Aradului 56 A"
+          "pret": 10.19,
+          "brand": "SOCAR",
+          "statie": "Timisoara Calea Aradului",
+          "adresa": "Calea Aradului, nr. 107/A, Timisoara, jud.  Timis"
         }
       },
       "brands": [
@@ -5176,12 +5176,12 @@ window.PECO_DATA = {
             "max": 9.64
           },
           "motorina": {
-            "min": 10.11,
-            "max": 10.11
+            "min": 10.28,
+            "max": 10.28
           },
           "motorina_premium": {
-            "min": 11.2,
-            "max": 11.2
+            "min": 11.37,
+            "max": 11.37
           },
           "gpl": null,
           "are_gpl": false
